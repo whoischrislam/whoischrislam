@@ -4,7 +4,7 @@ Design engineer with roots in product design. 14 years designing products, and I
 
 I work across product, design, and engineering, and I use AI as a force multiplier to move fast while owning the architecture and the product calls. Design is where I start; production is where I finish.
 
-> 👀 **Open to design engineer, product design engineer, and product designer roles. Full-time.** I'm selective about the problem, not the introduction, so reach out directly. [whoischrislam@gmail.com](mailto:whoischrislam@gmail.com)
+> 👀 **Open to design engineer, product engineer, and product manager roles. Full-time.** I'm selective about the problem, not the introduction, so reach out directly. [whoischrislam@gmail.com](mailto:whoischrislam@gmail.com)
 
 ## Recent work
 
