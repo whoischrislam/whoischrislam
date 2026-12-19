@@ -35,6 +35,6 @@ I advise **y30**, voice AI for older adults and their caregivers. As co-founder 
 - Portfolio: [whoischrislam.github.io](https://whoischrislam.github.io)
 - LinkedIn: [linkedin.com/in/whoischrislam](https://linkedin.com/in/whoischrislam)
 - Email: [whoischrislam@gmail.com](mailto:whoischrislam@gmail.com)
-- Remote US, based in Honolulu. I work West Coast hours and travel to the Bay Area or Seattle quarterly.
+- Based in Seattle, WA. Remote US or hybrid in Seattle, Pacific hours, open to relocation for the right role.
 
 Outside work: board games (I'm designing one), 20+ years dancing, and roller skating.
